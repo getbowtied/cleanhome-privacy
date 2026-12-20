@@ -2,7 +2,7 @@
   "name": "Romi Remote GitHub 2",
   "order": 2,
   "values": {
-    "Focus.cardShadowElevation": "12.0",
+    "Card.focusedElevation": "12.0",
     "Focus.lineShadowElevation": "12.0",
     "CardDefaults.scale.focusedScale": "1.1",
     "ColorScheme.background": "argb:ff0f3d2a",

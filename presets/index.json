@@ -1,6 +1,7 @@
 {
   "presets": [
     "romi-remote-github.json",
-    "romi-remote-github-2.json"
+    "romi-remote-github-2.json",
+    "romi-light-remote-github.json"
   ]
 }
