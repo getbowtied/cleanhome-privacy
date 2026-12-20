@@ -16,7 +16,7 @@
     "ColorScheme.inverseSurface": "argb:ffe2e4ff",
     "ColorScheme.inverseOnSurface": "argb:ff0f3d2a",
     "ColorScheme.inversePrimary": "argb:ff4a57b4",
-    "Typography.Brand": "google-sans",
-    "Typography.Plain": "google-sans-text"
+    "Typography.Brand": "google:Lobster",
+    "Typography.Plain": "google:Playfair Display"
   }
 }
