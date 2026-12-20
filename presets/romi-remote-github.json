@@ -1,0 +1,29 @@
+{
+  "name": "Romi Remote GitHub",
+  "order": 1,
+  "values": {
+    "ColorScheme.primary": "argb:ffffb870",
+    "ColorScheme.onPrimary": "argb:ff4a2800",
+    "ColorScheme.primaryContainer": "argb:ff6a3c00",
+    "ColorScheme.onPrimaryContainer": "argb:ffffdcbe",
+    "ColorScheme.inversePrimary": "argb:ff8a5100",
+    "ColorScheme.secondary": "argb:ff80d8ff",
+    "ColorScheme.onSecondary": "argb:ff00344a",
+    "ColorScheme.tertiary": "argb:ffff8fb0",
+    "ColorScheme.onTertiary": "argb:ff5c1130",
+    "ColorScheme.background": "argb:ff0f2a1e",
+    "ColorScheme.surface": "argb:ff0f2a1e",
+    "ColorScheme.onSurface": "argb:ffd8f5e0",
+    "ColorScheme.surfaceVariant": "argb:ff2c4a3a",
+    "ColorScheme.onSurfaceVariant": "argb:ffb8d8c4",
+    "ColorScheme.surfaceTint": "argb:ffffb870",
+    "ColorScheme.inverseSurface": "argb:ffffb870",
+    "ColorScheme.inverseOnSurface": "argb:ff3a1d00",
+    "Typography.Brand": "FontFamily.Serif",
+    "Typography.Plain": "google-sans-text",
+    "ListItemDefaults.shape.shape": "token:CornerNone",
+    "ListItemDefaults.shape.focusedShape": "token:CornerNone",
+    "ListItemDefaults.shape.pressedShape": "token:CornerNone",
+    "ListItemDefaults.scale.focusedScale": "1.05"
+  }
+}
