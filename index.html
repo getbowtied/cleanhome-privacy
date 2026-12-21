@@ -5,28 +5,31 @@
 <title>Clean Home privacy policy</title>
 <link rel="icon" href="./icon.png">
 <style>
-*{box-sizing:border-box}body{margin:0 auto;width:min(100% - 2.5rem,46rem);background:#fafbfc;color:#283241;font:1.08rem/1.65 system-ui,sans-serif;padding-bottom:4rem}header,strong{display:flex;align-items:center;gap:.65rem}header{justify-content:space-between;padding:1.4rem 0;border-bottom:1px solid #d6dde4}img{border-radius:10px}a{color:#1555a1;text-underline-offset:.25rem;font-size:1rem}h1,h2,strong{color:#101823;line-height:1.16}h1{font-size:clamp(2rem,6vw,3rem);letter-spacing:-.045em;margin:3rem 0 .7rem}small{display:block;color:#546477;font-size:.98rem;margin-bottom:1.7rem}h2{font-size:1.45rem;letter-spacing:-.02em;margin:2.4rem 0 .7rem}p{margin:.75rem 0}footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #d6dde4}
+*{box-sizing:border-box}body{margin:0 auto;width:min(100% - 2.5rem,46rem);background:#fafbfc;color:#283241;font:1.08rem/1.65 system-ui,sans-serif;padding-bottom:4rem}header,strong{display:flex;align-items:center;gap:.65rem}header{justify-content:space-between;padding:1.4rem 0;border-bottom:1px solid #d6dde4}img{border-radius:10px}a{color:#1555a1;text-underline-offset:.25rem;font-size:1rem}h1,h2,strong{color:#101823;line-height:1.16}h1{font-size:clamp(2rem,6vw,3rem);letter-spacing:-.045em;margin:3rem 0 .7rem}small{display:block;color:#546477;font-size:.98rem;margin-bottom:1.7rem}h2{font-size:1.45rem;letter-spacing:-.02em;margin:2.4rem 0 .7rem}p,ul{margin:.75rem 0}li{margin:.3rem 0}footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #d6dde4}
 </style>
 <header><strong><img alt="" src="./icon.png" width="38" height="38">Clean Home</strong><a lang="fr" href="./fr.html">Français</a></header>
 <main><h1>Clean Home privacy policy</h1>
-<small>Published by getbowtied · Updated 18 December 2026</small>
-<p>For privacy questions or deletion help, email getbowtied using the address under App support on the Clean Home listing on Google Play.</p>
-<h2>Your home screen</h2>
-<p>Clean Home lists installed TV apps to display and launch them. The list stays on the TV. Your app order, startup markers and whether the Continue where you left off row is shown are available before unlock. Clean Home also remembers whether it asked for TV listings access. It has no accounts, ads or analytics. We do not sell your data.</p>
-<h2>Accessibility service</h2>
-<p>Setup checks whether the service is enabled. The service receives key events to open the grid on Home, dismiss the screensaver with Back and open notifications on a long press. Double-press Home shortcuts are unavailable. Other keys pass through unchanged and indicate when you resume using the TV.</p>
-<p>The service checks Home signals and window changes to recognize the system launcher and retry interrupted returns. Android can initially report window changes from any app. Clean Home checks package and activity names for the launcher and, during a return, apps on the grid. It never reads screen content or saves or sends key events or window details.</p>
-<p>The grid can open automatically at startup before unlock, on wake and when the system home appears. Clean Home keeps the latest boot count for startup and a separate marker while the grid is active. It clears that marker on pause or uses it to restore an interrupted grid during the same boot. Turn off Clean Home in Settings &gt; Accessibility to restore normal Home controls.</p>
-<h2>Optional viewing cards</h2>
-<p>Anyone using the TV can see these cards. The 30-day display limit does not delete saved files. Selecting a card opens the publishing app and may send it its own media link, ID or playback position to resume.</p>
-<p>With TV listings access, Clean Home reads Watch Next titles, details, artwork, links and progress from participating apps. It keeps no separate list. Revoke this permission in the app’s system settings to hide these cards.</p>
-<p>With notification access, Clean Home reads active media sessions in the background. It requests no notification categories and does not read notification content. It saves each app’s latest title, artist or channel, artwork, duration, position, update time and available media ID or link in private storage across restarts.</p>
-<p>Saved media stays until replaced or cleared. Hold OK on a saved media card and choose Remove. A dismissal time remains until newer playback or clearing. Turn off notification access to clear saved media and dismissals when Clean Home detects the change.</p>
-<h2>Artwork requests</h2>
-<p>Clean Home downloads artwork over HTTPS from addresses supplied by apps, including in the background for media cards. The image host receives your IP address and the requested path and parameters, which may identify the content or include identifiers supplied by the app. Redirects can involve other hosts. Their privacy policies govern their logs. Watch Next images stay in memory. Saved media cards can include an image on disk.</p>
-<h2>Design presets</h2>
-<p>When you open Design Settings, Clean Home downloads its design presets over HTTPS from its own site on GitHub Pages (getbowtied.github.io). GitHub receives your IP address and the requested file, under GitHub's privacy policy. Clean Home sends nothing else and keeps the presets in its own storage.</p>
-<h2>Clearing data</h2>
-<p>Clean Home excludes its data from Android backup. Clear its storage in TV settings to delete all local data, including preferences and markers. Revoke access to stop new activity. Clearing storage does not delete records held by other apps or image hosts.</p>
+<p>Questions or deletion help: email getbowtied at the address under App support on Clean Home's Google Play listing.</p>
+<h2>In short</h2>
+<p>Clean Home has no account, no ads and no analytics. It never sells your data. What it keeps stays on this TV.</p>
+<h2>The Accessibility service</h2>
+<p>Clean Home uses it to take over the Home button: it receives the remote's keys and notices when the usual home screen appears. It never reads what is on screen and never saves or sends your keys. Other keys work as usual.</p>
+<p>To turn it off, go to Settings &gt; Accessibility &gt; Clean Home.</p>
+<h2>Continue where you left off (optional)</h2>
+<p>If you allow it, Clean Home shows what you were watching:</p>
+<ul>
+<li>With TV listings access, it reads the Watch Next items that apps share.</li>
+<li>With notification access, it reads what is playing now (title, image, position). It never reads your notifications.</li>
+</ul>
+<p>Anyone using this TV can see these cards. To remove one, hold OK on it and choose Remove. Turn off either access to stop.</p>
+<h2>What goes online</h2>
+<ul>
+<li>Images on cards come from the addresses the apps give. That site sees your IP address and which image is asked for.</li>
+<li>Design presets and the fonts list come from Clean Home's site on GitHub Pages (getbowtied.github.io). GitHub sees your IP address.</li>
+<li>Fonts you choose come from Google Fonts, through your TV. Google sees your IP address.</li>
+</ul>
+<p>Nothing else is sent.</p>
+<h2>Delete your data</h2>
+<p>Clean Home is not backed up. To delete everything it keeps, clear its storage in the TV's app settings.</p>
 </main><footer><a href="#">Back to top</a></footer>
 </html>
