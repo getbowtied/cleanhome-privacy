@@ -2,8 +2,6 @@
   "name": "OLED",
   "order": 4,
   "values": {
-    "Typography.Brand": "google:Climate Crisis",
-    "Typography.Plain": "google:Climate Crisis",
     "ColorScheme.primary": "argb:ffe6e6e6",
     "ColorScheme.onPrimary": "argb:ff0a0a0a",
     "ColorScheme.primaryContainer": "argb:ff333333",
